@@ -19,7 +19,7 @@ void rotate(int a[],int start,int i,int j){
     }
     else{
         swapblock(a,start,start+i,j);
-        rotate(a,start,i-j,j);
+        rotate(a,start+j,i-j,j);
     }
 }
 int main(){
