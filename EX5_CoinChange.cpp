@@ -21,10 +21,12 @@ int coinChange(int a[],int n,int S ){
 int main(void){
     int a[9]={1,2,5,10,20,50,100,200,500};
     int n=9;
+    int j;
     int S;
     printf("Nhập số tiền cần đổi: \n");
     scanf("%d",&S);
     int so=coinChange(a,9,S);
     printf("Số tờ tiền là:%d",so);
     return 0;
+
 }
