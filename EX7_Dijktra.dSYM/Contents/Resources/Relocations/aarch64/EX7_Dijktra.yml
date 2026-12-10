@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     "/Users/soncris/Giải thuật/EX7_Dijktra"
+relocations:     []
+...
