@@ -1,6 +1,5 @@
 #include<stdio.h>
 #define m 100
-int v[m];int w[m];
 int max(int a,int b){
     return a>b?a:b;
 
