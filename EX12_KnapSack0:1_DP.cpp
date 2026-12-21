@@ -24,7 +24,7 @@ int main() {
     int n = 4, W = 7;
     int w[m] = {0, 1, 3, 4, 5};
     int v[m] = {0, 1, 4, 5, 7};
-    int dp[m][m];
+    int dp[m][m];//gtri lon nhat ;
 
     printf("%d\n", knapSack(n, W, v, w, dp));
 
