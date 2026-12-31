@@ -24,11 +24,13 @@ int main(){
         {0, INF, INF, INF,   0}
     };
     floyd(n,dist);
+    
     for(int i=1;i<=n;i++){
         for(int j=1;j<=n;j++){
             if(dist[i][j]==INF) printf("-1 ");
-            else printf("%lld ",dist[i][j]);
+            else printf("%2lld ",dist[i][j]);
         }
+        printf("\n");
 
     }
 
